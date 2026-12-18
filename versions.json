@@ -1,6 +1,6 @@
 {
-  "openchamber": "2.10.2",
-  "openchamber_commit": "b9024742d5243a3a9b1229c0fe90b6f94b0511d8",
+  "openchamber": "2.11.0",
+  "openchamber_commit": "aaf3baa8184a00e587bbca199fb94bb32b5fbcd5",
   "claude_code": "2.1.352",
-  "built_at": "2026-12-17T20:43:49Z"
+  "built_at": "2026-12-18T20:41:45Z"
 }
